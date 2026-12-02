@@ -45,10 +45,6 @@ A revisión lingüística e técnica está en marcha coa participación de:
   Investigación en Humanidades).
 - **Olga Carreras Montoto** ([Usable y Accesible](https://www.usableyaccesible.com/)): revisora de accesibilidade e usabilidade.
 - **FAxPG** ([faxpg.es](https://faxpg.es/)): Federación de Asociacións de Persoas Xordas de Galicia.
-- **Fundación Uxío Novoneyra**
-  ([uxionovoneyra.gal](https://uxionovoneyra.gal/)): fundación cultural de
-  Folgoso do Courel (Lugo) que conserva e difunde a obra do poeta Uxío
-  Novoneyra e promove o galego e a cultura de Galicia.
 
 **Quen queira sumarse**, ten as portas abertas: ler un criterio, votar as
 palabras aínda abertas ou contar eratas serve igual (ver

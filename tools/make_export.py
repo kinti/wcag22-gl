@@ -266,7 +266,8 @@ def main() -> int:
       <a href="https://www.cirp.gal/" hreflang="gl">Centro Ramón Piñeiro</a>
       para a Investigación en Humanidades), de Olga Carreras Montoto
       (<a href="https://www.usableyaccesible.com/" hreflang="es">Usable y Accesible</a>),
-      da <a href="https://faxpg.es/" hreflang="gl">FAxPG</a> (Federación de Asociacións de Persoas Xordas de Galicia).
+      da <a href="https://faxpg.es/" hreflang="gl">FAxPG</a> (Federación de Asociacións de Persoas Xordas de Galicia),
+      da <a href="https://fundacionronsel.org/" hreflang="es">Fundación Ronsel</a> (inclusión social e empregabilidade).
       Quen queira sumarse á revisión, ten as portas abertas: toda achega figurará
       no equipo de revisión da Candidata.</p>
     </section>

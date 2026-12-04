@@ -45,6 +45,7 @@ A revisión lingüística e técnica está en marcha coa participación de:
   Investigación en Humanidades).
 - **Olga Carreras Montoto** ([Usable y Accesible](https://www.usableyaccesible.com/)): revisora de accesibilidade e usabilidade.
 - **FAxPG** ([faxpg.es](https://faxpg.es/)): Federación de Asociacións de Persoas Xordas de Galicia.
+- **Fundación Ronsel** ([fundacionronsel.org](https://fundacionronsel.org/)): fundación de inclusión social e empregabilidade; revisión en linguaxe clara e perspectiva de persoas usuarias con competencias dixitais diversas.
 
 **Quen queira sumarse**, ten as portas abertas: ler un criterio, votar as
 palabras aínda abertas ou contar eratas serve igual (ver

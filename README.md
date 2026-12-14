@@ -24,8 +24,8 @@ pezas, listadas en `docs/checklist.md`).
 
 ## Quen a impulsa
 
-**[Jesús Quintana Fernández](https://a11y.es)**, fundador de
-[a11y.es](https://a11y.es/), tradutor e coordinador do proxecto.
+**[Jesús Quintana Fernández](https://achander.com)**, fundador de
+[achander.com](https://achander.com/), tradutor e coordinador do proxecto.
 Anuncio público de intención enviado á lista
 [`w3c-translators`](https://lists.w3.org/Archives/Public/w3c-translators/2026OctDec/0002.html)
 do W3C o 20 de outubro de 2026, e camiño de tradución voluntaria acordado

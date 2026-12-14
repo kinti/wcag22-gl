@@ -239,8 +239,8 @@ def main() -> int:
     # -- 6) disclaimer de tradución -------------------------------------------
     DISCLAIMER = f'''<section id="traducion-gl" class="introductory">
       <h2 lang="en">Web Content Accessibility Guidelines (WCAG) 2.2</h2>
-      <p><strong>Tradutor:</strong> <strong>Jesús Quintana</strong> - <strong>a11y.es</strong>,
-      <a href="https://a11y.es/">https://a11y.es/</a>, <a href="mailto:hola@a11y.es">hola@a11y.es</a>.</p>
+      <p><strong>Tradutor:</strong> <strong>Jesús Quintana</strong> - <strong>achander.com</strong>,
+      <a href="https://achander.com/">https://achander.com/</a>, <a href="mailto:hola@achander.com">hola@achander.com</a>.</p>
       <h2>Tradución ao galego</h2>
       <p><strong>BORRADOR de tradución non oficial - pendente de revisión
       externa.</strong> É unha tradución voluntaria completada e rexistrada
@@ -254,7 +254,7 @@ def main() -> int:
       imprecisións. A única versión oficial e normativa do documento é a orixinal en inglés,
       dispoñible no sitio web do {ABBR}:
       <a href="https://www.w3.org/TR/2024/REC-WCAG22-20241212/" lang="en">https://www.w3.org/TR/2024/REC-WCAG22-20241212/</a>.</p>
-      <p>Tradutor: Jesús Quintana (<a href="https://a11y.es/">a11y.es</a>).</p>
+      <p>Tradutor: Jesús Quintana (<a href="https://achander.com/">achander.com</a>).</p>
       <p>Erratas: <a href="errata.html">páxina de erratas da tradución galega</a> (rexistro público a través das
       <a href="https://github.com/kinti/wcag22-gl/issues">incidencias do repositorio</a>).</p>
       <p>Revisión lingüística e técnica en marcha coa participación de

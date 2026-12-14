@@ -354,7 +354,7 @@
 | automaticamente | CORRECTO sen tilde: en galego os adverbios en -mente non levan acento (norma RAG; o español «automáticamente» non aplica). Corpus: 11×, ningunha con acento | ✅ sen cambio |
 | RFC2119 keys (MAY, MUST…) | **NO se traducen**: son as palabras clave DEFINIDAS polo RFC; o propio texto explica «tal e como se amosan aquí»; Sidar mantívoas igual | ✅ sen cambio |
 | «Ademais» sen tilde | CORRECTO: a acentuación galega só acentúa agudas terminadas en vogal/-n/-s; as palabras graves rematadas en -s NON levan tilde (a diferenza do español). Compara «tamén», que sí (aguda en -n) | ✅ sen cambio |
-| disclaimer LTO | **«Tradución liderada por Jesús Quintana (a11y.es)»** (orde de Jesús) | ✅ |
+| disclaimer LTO | **«Tradución liderada por Jesús Quintana (achander.com)»** (orde de Jesús; 14-dic sustitúese a11y.es → achander.com) | ✅ |
 | Tres Flash ou Por Debaixo do Limiar (2.3.1) | literal de «Three Flaves or Below Threshold». ⚠️ NOTA estilo: os títulos usan maiúscula inglesa (Title Case) herdada; o galego natural usaría minúscula («Tres flash ou por debaixo do limiar»), decisión de estilo para a rolda ILG en TODO o documento | ⚠️ ILG |
 | bug «aparecen in all maiúsculas» | bug do make_export.py (comentario ReSpec partía a frase) → «aparecen en maiúsculas» | ✅ |
 
